@@ -7,6 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ToDoPro macOS updates</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.40</title>
+      <description>&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The three built-in folder templates (Graphic Design, Motion Graphics, Video Editing) are now locked: they are always exactly what this ToDoPro release ships and change only with a new release. On launch an edited copy is put back and a deleted one comes back; a copy edited by a Mac on an older version never wins through sync. Settings shows them read-only (&amp;quot;Built in — updated with ToDoPro releases&amp;quot;; no rename, folder or Used For edits, no delete), and AppState refuses to change them. Your own templates stay fully editable, including one that only shares a built-in&amp;#x27;s name (it is kept next to the built-in). MCP: `list_folder_templates` returns `built_in`, and `propose_folder_template` refuses a built-in as `base_template_id`. Merging a portable backup brings in your own templates; a backup&amp;#x27;s copies of the built-ins (including one made on an earlier version) are ignored.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <sparkle:descriptionFormat>html</sparkle:descriptionFormat>
+      <pubDate>Sat, 05 Dec 2026 15:45:13 +0000</pubDate>
+      <enclosure url="https://github.com/hiyuno/todopro_updates/releases/download/v2.0.40/ToDoPro-2.0.40.dmg" sparkle:version="68" sparkle:shortVersionString="2.0.40" type="application/octet-stream" sparkle:edSignature="UYoXgOufeiG4vyR9HUNl31fA5k7dZwc0iL/2d/J2ynfm4wFcoEsJ5uSsiFcwMFxkGBjXN24WKWFQW+8Z6PB4DQ==" length="17272765"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.39</title>
       <description>&lt;h3&gt;Changed&lt;/h3&gt;
 &lt;ul&gt;
@@ -643,6 +653,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UJNbPMit0+N8I+4YXueETjnYEQPZhVtoLh/tStaOAAwXivS5U8PuBbBum91dtyP3tmveg7FR9nnthoAUEqqzDw==
-length: 72310
+edSignature: uFpvbhEam+C8/F/jYvmaFE8ZMQ0tdouN5ru4vUW6IuyMhyycVR7PDI3bwBaLH3TTVlxOiuuCqfzO7ZqFpU4uAA==
+length: 73858
 -->
