@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ToDoPro macOS updates</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.39</title>
+      <description>&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;MCP: the confirmation dialog now waits up to 4.5 minutes (was 2) before declining on its own, so there is time to read a template or task preview. The Claude client must allow it too: add `&amp;quot;timeout&amp;quot;: 300000` to the `todopro` MCP server entry (otherwise Claude stops waiting after 60 s and the dialog closes).&lt;/li&gt;
+&lt;li&gt;New installs start with WALO&amp;#x27;s three folder templates (Graphic Design, Motion Graphics, Video Editing): shared 00_AI and 01_Assets at the project root, a single-piece layout, and &amp;quot;Used for&amp;quot; filled in. They have fixed ids and an old fixed date, so they never duplicate or override templates synced from another Mac. Existing templates are not changed: a default is added only when the library is empty or no template has its name or id.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <sparkle:descriptionFormat>html</sparkle:descriptionFormat>
+      <pubDate>Sat, 05 Dec 2026 15:20:14 +0000</pubDate>
+      <enclosure url="https://github.com/hiyuno/todopro_updates/releases/download/v2.0.39/ToDoPro-2.0.39.dmg" sparkle:version="67" sparkle:shortVersionString="2.0.39" type="application/octet-stream" sparkle:edSignature="Fht+b4R7/HeGpl4RT3eDmR2qoWilJ5dk2PSKfIRGOudyt92BR8BJhh+Jes6wcj0myQZQhn/m4DrNBMPAlfq7AA==" length="17224636"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.38</title>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -632,6 +643,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7nLY14c3ZAz9ZYvarrMIJk143CMNYkKP5qH6P4hU1UkKO1s3IEihL0O6LGVR59y1/SRubtlimgTf5T69Alo7Bg==
-length: 70870
+edSignature: UJNbPMit0+N8I+4YXueETjnYEQPZhVtoLh/tStaOAAwXivS5U8PuBbBum91dtyP3tmveg7FR9nnthoAUEqqzDw==
+length: 72310
 -->
