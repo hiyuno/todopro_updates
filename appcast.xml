@@ -7,6 +7,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ToDoPro macOS updates</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.38</title>
+      <description>&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;MCP: `complete_tasks` closes a finished production&amp;#x27;s tasks. Pass `task_ids`, `toggl_project_id` (every open task of that project, archived projects included) or both; at most 100 tasks. Without `confirm` it returns a preview (each task&amp;#x27;s project, column, open subtasks, running timer, already done) and what is skipped and why; with `&amp;quot;confirm&amp;quot;: true` ToDoPro asks in a dialog and then completes them exactly like the board&amp;#x27;s checkbox: Done column, completion date now, open subtasks checked (or, with `complete_subtasks: false`, tasks with open subtasks are skipped). Recorded time is kept and nothing is deleted. A task whose timer is running is skipped, never stopped; tasks deleted, finished, started or edited while the dialog was open are skipped too, so nothing is completed twice.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;iCloud sync now keeps each task (with its subtasks) and each note on its own: when two Macs edited different tasks or notes before syncing, both edits survive on both Macs, and when both edited the same one, the newest edit wins. A task or note created on one Mac is no longer dropped by a newer library from the other Mac, and a deletion stays deleted even if the other Mac edited the item later. Projects, settings and templates still follow the newest library as before. A Mac on 2.0.37 or older keeps syncing with an updated Mac and cannot remove edits from it, though it may briefly show its own older copy until the updated Mac saves again.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A task or note edited, created or deleted at the moment iCloud sync wrote the other Mac&amp;#x27;s library is no longer thrown away; that save used to keep only Settings and reload the library from disk.&lt;/li&gt;
+&lt;li&gt;A task kept from the other Mac&amp;#x27;s library brings the project it belongs to, so its timer can still be started.&lt;/li&gt;
+&lt;li&gt;When the other Mac&amp;#x27;s newer copy of a task arrives, this Mac keeps its own folder links (bookmarks) for that task instead of taking ones it cannot open.&lt;/li&gt;
+&lt;li&gt;Restoring a backup with iCloud sync on now holds on both Macs: restored tasks and notes count as edited at the moment of the restore, and a task or note deleted since the backup comes back as a new item (with its tracked time) instead of being deleted again by the other Mac.&lt;/li&gt;
+&lt;li&gt;A task edit saved at the moment sync merged the other Mac&amp;#x27;s changes into this Mac&amp;#x27;s library no longer erases those changes.&lt;/li&gt;
+&lt;li&gt;Completing a task that had recorded time but was back in Today or To Do (for example a paused task dragged there) no longer shows its total time as 0.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <sparkle:descriptionFormat>html</sparkle:descriptionFormat>
+      <pubDate>Sat, 05 Dec 2026 14:21:37 +0000</pubDate>
+      <enclosure url="https://github.com/hiyuno/todopro_updates/releases/download/v2.0.38/ToDoPro-2.0.38.dmg" sparkle:version="66" sparkle:shortVersionString="2.0.38" type="application/octet-stream" sparkle:edSignature="HUQS2cLyHaK0wEzWTSCN5o087shY4glbZ1BiWA4FQmIkfFy8kUTB/E1mUNo1hHQImIaQo1ZtdaYkK/EozU8yAw==" length="17222269"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.37</title>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -609,6 +632,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: XNg8KdocJm04OaTN682E5ZCRfeFAKF3KxlvQNe1BgyE8XUm8WaJf/pSOft4rREsJIXy+moLMeSNZn9sbdyV8CQ==
-length: 67461
+edSignature: 7nLY14c3ZAz9ZYvarrMIJk143CMNYkKP5qH6P4hU1UkKO1s3IEihL0O6LGVR59y1/SRubtlimgTf5T69Alo7Bg==
+length: 70870
 -->
