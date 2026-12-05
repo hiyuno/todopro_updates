@@ -7,6 +7,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ToDoPro macOS updates</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.37</title>
+      <description>&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Folder templates can have a single-piece layout: when a production has exactly one piece, those folders are created directly in the project folder with no piece folder (own numbering, shared folders included). Templates without one keep today&amp;#x27;s behavior, and 2+ pieces are unchanged. Settings › New Project Folder edits it in a third section, &amp;quot;Single Piece (No Piece Folder)&amp;quot;.&lt;/li&gt;
+&lt;li&gt;MCP: `list_folder_templates` returns `single_piece_folders`; `propose_folder_template` accepts, validates and diffs it (`single_piece_folders: {added, removed}`, counted in the 100-folder limit); the `create_folders` preview gives each piece a `layout` (`flat` or `per_piece`), and a flat piece&amp;#x27;s `path` is the project folder.&lt;/li&gt;
+&lt;li&gt;A Mac on an older ToDoPro that saves the library no longer wipes single-piece layouts for good: this version keeps a local copy of the last layout per template and puts it back when a library from an older version arrives without it; Settings notes when that happened. The restored layout is saved and synced with the next real edit, never on its own, so it cannot overwrite the older Mac&amp;#x27;s later edits.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;MCP: when the AI client stops waiting for an answer (its own timeout), the confirmation dialog closes and a later Allow saves nothing. Before, a dialog approved after the client had already reported a timeout still saved the template, tasks or folders.&lt;/li&gt;
+&lt;li&gt;A template that still has the name and folders of an old built-in default (&amp;quot;Motion Animation&amp;quot;, &amp;quot;Graphic Design&amp;quot;) is no longer deleted on launch when it has shared folders, a single-piece layout or &amp;quot;Used For&amp;quot;.&lt;/li&gt;
+&lt;li&gt;Folder templates saved over MCP or in Settings no longer go back to an older version when the other Mac saves its library before it received the change: each template now keeps its newest edit when two libraries meet, while the rest of the library still follows the newest copy. A template copy re-saved unchanged by an older ToDoPro no longer drops shared folders or &amp;quot;Used For&amp;quot;.&lt;/li&gt;
+&lt;li&gt;A folder template saved (or created) at the moment iCloud sync wrote the other Mac&amp;#x27;s library is no longer thrown away: the save that lost that race used to keep only Settings and reload the library from disk.&lt;/li&gt;
+&lt;li&gt;A Settings field of a folder template that commits its own unchanged value no longer counts as an edit (no new timestamp, no library save), so it cannot make a stale copy outrank a real edit made on another Mac.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <sparkle:descriptionFormat>html</sparkle:descriptionFormat>
+      <pubDate>Sat, 05 Dec 2026 03:01:26 +0000</pubDate>
+      <enclosure url="https://github.com/hiyuno/todopro_updates/releases/download/v2.0.37/ToDoPro-2.0.37.dmg" sparkle:version="65" sparkle:shortVersionString="2.0.37" type="application/octet-stream" sparkle:edSignature="NbX2IHN+SsTBOUMYzhJl6HQpY8sLc6RFN4Q27xz7AUmo+NCVrl4zs00IbYyq4klLjlLMN6kYavMk4SugjRk6CQ==" length="17102469"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.36</title>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -588,6 +609,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 56jFzNBo5wh2A89+H+M5IUugAXDPbXa/mAvwKKUF+FghT4qnHn590tEYA12DhcEtAANnuZhUwN7wlXg7yGdeBg==
-length: 64109
+edSignature: XNg8KdocJm04OaTN682E5ZCRfeFAKF3KxlvQNe1BgyE8XUm8WaJf/pSOft4rREsJIXy+moLMeSNZn9sbdyV8CQ==
+length: 67461
 -->
