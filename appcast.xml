@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ToDoPro macOS updates</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.43</title>
+      <description>&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The checklist icon on a subtask row is now a toggle button: on (accent) shows the to-dos with their count, off collapses the whole list into the row.&lt;/li&gt;
+&lt;li&gt;The checklist&amp;#x27;s &amp;quot;+ Add Item&amp;quot; now looks like &amp;quot;+ Add Subtask&amp;quot;: same size, weight and color, accent on hover.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <sparkle:descriptionFormat>html</sparkle:descriptionFormat>
+      <pubDate>Thu, 10 Dec 2026 20:32:45 +0000</pubDate>
+      <enclosure url="https://github.com/hiyuno/todopro_updates/releases/download/v2.0.43/ToDoPro-2.0.43.dmg" sparkle:version="71" sparkle:shortVersionString="2.0.43" type="application/octet-stream" sparkle:edSignature="1dUK7Wdszacwx1HamlSlP4LmV7EelzcgC/p8qPqdyUebXzVM0zxlUbtSre0wD3/M+brMI0nawP4MS+/nj1j8AA==" length="17402208"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.42</title>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -686,6 +697,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PTmrXay0Eo1Idj8FgRto61LVTMH/L+34ZzQBBM1f2LO7nMK9TUObbBAZWnNcOAYehgLqhD8XFmxkEEMsik/OCg==
-length: 76795
+edSignature: aXe+fNFjfUGLOasYInivH3pqMzcjZxuem5lVGZDPFDeeVUj9x8HZ8upSBjEiVXITJdOm32eJF42bGgQv7MSpBA==
+length: 77747
 -->
