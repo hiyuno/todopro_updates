@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ToDoPro macOS updates</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.42</title>
+      <description>&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Editing a subtask shows a checklist button next to stage, billable, tags and work type: it saves the edit and opens &amp;quot;Add item&amp;quot; for that subtask&amp;#x27;s to-dos.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The stage button of the subtask editor is a circle with a flag until a stage is chosen (was a wide pill); choosing or clearing a stage animates between the circle and the stage pill.&lt;/li&gt;
+&lt;li&gt;Checklist to-dos stay on one line like subtask titles; the full text shows in the tooltip.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <sparkle:descriptionFormat>html</sparkle:descriptionFormat>
+      <pubDate>Thu, 10 Dec 2026 20:12:44 +0000</pubDate>
+      <enclosure url="https://github.com/hiyuno/todopro_updates/releases/download/v2.0.42/ToDoPro-2.0.42.dmg" sparkle:version="70" sparkle:shortVersionString="2.0.42" type="application/octet-stream" sparkle:edSignature="rnZ6I9f0x81QhIqPFPtIrOXsS0HSdtxgGgUXJ3oh71PIXBdCqSGQsJjTzTapTepYvT0tVEE6U6zApZDlAYEQBA==" length="17394690"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.41</title>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -671,6 +686,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: N0z2udvHIoF3h10nQHkq5tG6AM2lZP9fFveTKRYI0LIgujDE4tXECOu2NP2REkNBpUSqdT1eKwrx2jT/zjzDAA==
-length: 75619
+edSignature: PTmrXay0Eo1Idj8FgRto61LVTMH/L+34ZzQBBM1f2LO7nMK9TUObbBAZWnNcOAYehgLqhD8XFmxkEEMsik/OCg==
+length: 76795
 -->
