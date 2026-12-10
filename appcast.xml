@@ -7,6 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ToDoPro macOS updates</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.41</title>
+      <description>&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Subtasks can have a checklist of to-dos: right-click a subtask › Add Checklist, then Enter adds the next item. The row shows a checklist icon and a 2/5 count that turns green when every to-do is done; click the count to expand. Checked to-dos are crossed out; double-click to rename, and hover for drag-to-reorder and delete. Checking the last to-do completes the subtask, marking the subtask done checks every to-do, and unchecking one reopens it. The timer and the Toggl entry stay on the subtask; to-dos are never sent to Toggl.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Subtask titles in the Subtasks column stay on one line with a soft fade; hovering slides the title to show the rest (Reduce Motion shows it as a tooltip instead).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;ToDoPro no longer gets stuck at ~100% CPU while idle: when two iCloud timer syncs overlapped (for example a poll and a push notification), one of them could spin forever waiting on the already finished sync, draining the battery and freezing iCloud sync until the app was quit (CPU-IDLE-001).&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <sparkle:descriptionFormat>html</sparkle:descriptionFormat>
+      <pubDate>Thu, 10 Dec 2026 19:44:55 +0000</pubDate>
+      <enclosure url="https://github.com/hiyuno/todopro_updates/releases/download/v2.0.41/ToDoPro-2.0.41.dmg" sparkle:version="69" sparkle:shortVersionString="2.0.41" type="application/octet-stream" sparkle:edSignature="J/3IBYrOd1PdaOpDQH2HanEp+xZWdpNmxBKiwfR4RlaBoxiE8uqoZ5p+2PQL946+1S5X4p20J/fZZTG+4Er2DQ==" length="17389096"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.40</title>
       <description>&lt;h3&gt;Changed&lt;/h3&gt;
 &lt;ul&gt;
@@ -653,6 +671,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: uFpvbhEam+C8/F/jYvmaFE8ZMQ0tdouN5ru4vUW6IuyMhyycVR7PDI3bwBaLH3TTVlxOiuuCqfzO7ZqFpU4uAA==
-length: 73858
+edSignature: N0z2udvHIoF3h10nQHkq5tG6AM2lZP9fFveTKRYI0LIgujDE4tXECOu2NP2REkNBpUSqdT1eKwrx2jT/zjzDAA==
+length: 75619
 -->
