@@ -7,6 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ToDoPro macOS updates</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.44</title>
+      <description>&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;To-dos column: a single click on a subtask selects it (only one at a time) and slides in a column from the right with its to-dos (stage, progress, play/stop, close) while To do slides out on the left. Same row, Esc, the close button or another task closes it; another subtask swaps its content in place. The editor&amp;#x27;s checklist button and &amp;quot;Add Checklist&amp;quot; open it with &amp;quot;Add item&amp;quot; ready.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The Today column is now Projects and always groups its pieces by project. The group toggle moved to the To do header.&lt;/li&gt;
+&lt;li&gt;Subtask rows: one click selects at once (no double-click wait) and opens the To-dos column, a quick double-click edits; selecting or editing a row deselects the other.&lt;/li&gt;
+&lt;li&gt;Right-click on a subtask row now offers Delete (disabled for the running subtask).&lt;/li&gt;
+&lt;li&gt;Lunch moved to its own circle at the top right, left of the controls capsule.&lt;/li&gt;
+&lt;li&gt;To-dos no longer expand inside the subtask card; the row&amp;#x27;s checklist button turns green and the row gets an accent outline while its To-dos column is open.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <sparkle:descriptionFormat>html</sparkle:descriptionFormat>
+      <pubDate>Fri, 11 Dec 2026 02:27:00 +0000</pubDate>
+      <enclosure url="https://github.com/hiyuno/todopro_updates/releases/download/v2.0.44/ToDoPro-2.0.44.dmg" sparkle:version="72" sparkle:shortVersionString="2.0.44" type="application/octet-stream" sparkle:edSignature="RGJ4t/SdVEgX3PAJW8o+l/9Ad/I5JjKdjI+01x3yzPnq4I95TWOtJNw1KwqTDZ1LsxyYdA3hfvyIsH3m/csPDQ==" length="17449958"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.43</title>
       <description>&lt;h3&gt;Changed&lt;/h3&gt;
 &lt;ul&gt;
@@ -697,6 +715,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: aXe+fNFjfUGLOasYInivH3pqMzcjZxuem5lVGZDPFDeeVUj9x8HZ8upSBjEiVXITJdOm32eJF42bGgQv7MSpBA==
-length: 77747
+edSignature: aNnFoURRhLcX80YsUuKxle56ZKrkArn5IT9OdR6tncIicnHnkUeNAh6Q0kS2/UCVvvMWtoSjc/vzANJm0ukWDA==
+length: 79573
 -->
