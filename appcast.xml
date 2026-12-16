@@ -7,6 +7,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>ToDoPro macOS updates</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.48</title>
+      <description>&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;MCP `edit_tasks`: AI clients can now change existing tasks (title, notes, stage, tags, due date, estimate, billable, column) and add, rename, restage, reorder or delete subtasks and add, edit, check or delete the to-dos inside them — preview first, then applied only after you approve it in a ToDoPro dialog. Tasks with a running timer are skipped and reported, and subtasks with tracked time cannot be deleted over MCP.&lt;/li&gt;
+&lt;li&gt;MCP `delete_tasks`: AI clients can delete tasks after your approval in a dialog that states how much recorded time goes with them (ToDoPro has no trash; Toggl entries are kept). Tasks with recorded time are skipped unless the request explicitly includes it, and tasks with a running timer are never deleted.&lt;/li&gt;
+&lt;li&gt;MCP `get_task_detail` now lists each subtask&amp;#x27;s to-dos (id, title, done) so agents can edit them.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The lunch circle in the board header now matches the height of the controls capsule next to it.&lt;/li&gt;
+&lt;li&gt;Disconnecting Google Calendar now signs out only this Mac; it no longer revokes the access of your other Macs. To revoke it everywhere, use your Google Account permissions page.&lt;/li&gt;
+&lt;li&gt;Toggl time entries now name what you are doing: when no note was typed, `{details}` shows the next to-do of the active subtask (the first one not checked; long titles are shortened), and the board&amp;#x27;s &amp;quot;you are working on&amp;quot; line and the menu bar &amp;quot;Working on&amp;quot; line show the same text.&lt;/li&gt;
+&lt;li&gt;While a task&amp;#x27;s timer runs on this Mac, a to-do change that changes the next to-do shown in the entry (checking it, renaming it, or deleting or reordering to-dos so another one comes first) splits the Toggl entry at that moment, like switching subtasks; nothing splits when the name stays the same, the timer is paused, or it runs on another Mac.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Google Calendar no longer disappears from the header and menu bar while Settings says it is connected. The on/off setting synced between Macs, so a Mac that was not signed in turned the calendar off on the other one, and it stayed off after a relaunch or update. Each Mac now follows only its own Google sign-in.&lt;/li&gt;
+&lt;li&gt;Google Calendar comes back sooner after a network drop (first retry in 30 seconds), and a Keychain that cannot be read at launch no longer counts as signed out.&lt;/li&gt;
+&lt;li&gt;Days with many all-day events no longer crowd timed meetings out of the Google Calendar results.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <sparkle:descriptionFormat>html</sparkle:descriptionFormat>
+      <pubDate>Wed, 16 Dec 2026 16:56:00 +0000</pubDate>
+      <enclosure url="https://github.com/hiyuno/todopro_updates/releases/download/v2.0.48/ToDoPro-2.0.48.dmg" sparkle:version="76" sparkle:shortVersionString="2.0.48" type="application/octet-stream" sparkle:edSignature="za3DHRvacgYS2ZLp5qjvmr4eDblYX+PM6a2uFUpSiwoL1XT7Aowc+e51LxkZYDXtQof540u0NqpOT7VlACg7Cg==" length="17714474"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.44</title>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -715,6 +740,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: aNnFoURRhLcX80YsUuKxle56ZKrkArn5IT9OdR6tncIicnHnkUeNAh6Q0kS2/UCVvvMWtoSjc/vzANJm0ukWDA==
-length: 79573
+edSignature: XoQ/U454+yJfvmQ1I63ng8BVkHgs9k+dLPsHljog2DzOwj6HxkVbYBu0mUaPTniurFm0uA1LRZDFzwCsnjYoAA==
+length: 82853
 -->
